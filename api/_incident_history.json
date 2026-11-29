@@ -1,5 +1,18 @@
 [
   {
+    "run_id": "dqw-2026-11-29-type_coercion",
+    "generated_at": "2026-11-29T14:43:49Z",
+    "date": "2026-11-29",
+    "scenario": "type_coercion",
+    "severity": "critical",
+    "gate_verdict": "fail",
+    "drift_detected": true,
+    "checks_run": 50,
+    "anomalies_detected": 1,
+    "schema_drift_count": 1,
+    "status": "ok"
+  },
+  {
     "run_id": "dqw-2026-11-28-cardinality_collapse",
     "generated_at": "2026-11-28T14:43:17Z",
     "date": "2026-11-28",
