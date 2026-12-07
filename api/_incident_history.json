@@ -1,5 +1,18 @@
 [
   {
+    "run_id": "dqw-2026-12-07-value_distribution_shift",
+    "generated_at": "2026-12-07T17:50:44Z",
+    "date": "2026-12-07",
+    "scenario": "value_distribution_shift",
+    "severity": "warning",
+    "gate_verdict": "fail",
+    "drift_detected": true,
+    "checks_run": 50,
+    "anomalies_detected": 1,
+    "schema_drift_count": 0,
+    "status": "ok"
+  },
+  {
     "run_id": "dqw-2026-12-06-null_rate_shift",
     "generated_at": "2026-12-06T14:51:37Z",
     "date": "2026-12-06",
