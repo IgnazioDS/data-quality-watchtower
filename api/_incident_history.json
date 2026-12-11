@@ -1,5 +1,18 @@
 [
   {
+    "run_id": "dqw-2026-12-11-null_rate_shift",
+    "generated_at": "2026-12-11T22:38:06Z",
+    "date": "2026-12-11",
+    "scenario": "null_rate_shift",
+    "severity": "warning",
+    "gate_verdict": "fail",
+    "drift_detected": true,
+    "checks_run": 50,
+    "anomalies_detected": 1,
+    "schema_drift_count": 0,
+    "status": "ok"
+  },
+  {
     "run_id": "dqw-2026-12-10-schema_add",
     "generated_at": "2026-12-10T21:35:44Z",
     "date": "2026-12-10",
@@ -2319,19 +2332,6 @@
     "date": "2026-05-27",
     "scenario": "cardinality_collapse",
     "severity": "critical",
-    "gate_verdict": "fail",
-    "drift_detected": true,
-    "checks_run": 50,
-    "anomalies_detected": 1,
-    "schema_drift_count": 0,
-    "status": "ok"
-  },
-  {
-    "run_id": "dqw-2026-05-26-value_distribution_shift",
-    "generated_at": "2026-05-26T07:36:38Z",
-    "date": "2026-05-26",
-    "scenario": "value_distribution_shift",
-    "severity": "warning",
     "gate_verdict": "fail",
     "drift_detected": true,
     "checks_run": 50,
