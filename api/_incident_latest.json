@@ -1,28 +1,29 @@
 {
   "system": "data-quality-watchtower",
   "schema_version": 1,
-  "run_id": "dqw-2026-12-14-type_coercion",
+  "run_id": "dqw-2026-12-16-null_rate_shift",
   "fixture": "orders",
-  "scenario": "type_coercion",
-  "scenario_title": "Type coercion",
-  "scenario_description": "A numeric column starts arriving as free text.",
+  "scenario": "null_rate_shift",
+  "scenario_title": "Null-rate shift",
+  "scenario_description": "A reliably populated column starts arriving mostly empty.",
   "baseline_rows": 500,
   "current_rows": 500,
   "drift_detected": true,
-  "severity": "critical",
+  "severity": "warning",
   "gate_verdict": "fail",
   "detection_reasons": [
-    "Column `quantity` changed type from integer to string. Numeric consumers will coerce or reject the values without warning."
+    "Column `region` null rate moved from 0.024 to 0.43 (delta +0.406). A reliably populated column is now frequently empty."
   ],
-  "incident_summary": "Critical incident: type changes: quantity (integer -> string).",
+  "incident_summary": "Warning incident: null-rate drift on region (0.024 -> 0.430).",
   "findings": [
     {
-      "kind": "type_change",
-      "column": "quantity",
-      "message": "Column `quantity` changed type from integer to string. Numeric consumers will coerce or reject the values without warning.",
+      "kind": "null_rate_shift",
+      "column": "region",
+      "message": "Column `region` null rate moved from 0.024 to 0.43 (delta +0.406). A reliably populated column is now frequently empty.",
       "detail": {
-        "baseline_type": "integer",
-        "candidate_type": "string"
+        "baseline_null_rate": 0.024,
+        "candidate_null_rate": 0.43,
+        "delta": 0.406
       }
     }
   ],
@@ -30,24 +31,31 @@
   "metrics": {
     "checks_run": 50,
     "anomalies_detected": 1,
-    "schema_drift_count": 1
+    "schema_drift_count": 0
   },
-  "report_url": "https://github.com/IgnazioDS/data-quality-watchtower/blob/telemetry/reports/incident-2026-12-14.md",
-  "generated_at": "2026-12-14T23:51:29Z",
+  "report_url": "https://github.com/IgnazioDS/data-quality-watchtower/blob/telemetry/reports/incident-2026-12-16.md",
+  "generated_at": "2026-12-16T01:43:14Z",
   "previous_run": {
-    "run_id": "dqw-2026-12-13-cardinality_collapse",
-    "generated_at": "2026-12-13T20:34:49Z",
-    "scenario": "cardinality_collapse",
+    "run_id": "dqw-2026-12-14-type_coercion",
+    "generated_at": "2026-12-14T23:51:29Z",
+    "scenario": "type_coercion",
     "severity": "critical",
     "gate_verdict": "fail",
     "drift_detected": true,
     "delta": {
-      "severity": "critical -> critical",
+      "severity": "critical -> warning",
       "gate_verdict": "fail -> fail",
-      "scenario": "cardinality_collapse -> type_coercion"
+      "scenario": "type_coercion -> null_rate_shift"
     }
   },
   "recent_runs": [
+    {
+      "date": "2026-12-16",
+      "severity": "warning",
+      "gate_verdict": "fail",
+      "drift_detected": true,
+      "anomalies_detected": 1
+    },
     {
       "date": "2026-12-14",
       "severity": "critical",
@@ -248,13 +256,6 @@
       "date": "2026-11-15",
       "severity": "warning",
       "gate_verdict": "pass",
-      "drift_detected": true,
-      "anomalies_detected": 1
-    },
-    {
-      "date": "2026-11-14",
-      "severity": "critical",
-      "gate_verdict": "fail",
       "drift_detected": true,
       "anomalies_detected": 1
     }
