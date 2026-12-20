@@ -1,5 +1,18 @@
 [
   {
+    "run_id": "dqw-2026-12-20-schema_add",
+    "generated_at": "2026-12-20T11:21:35Z",
+    "date": "2026-12-20",
+    "scenario": "schema_add",
+    "severity": "warning",
+    "gate_verdict": "pass",
+    "drift_detected": true,
+    "checks_run": 51,
+    "anomalies_detected": 1,
+    "schema_drift_count": 1,
+    "status": "ok"
+  },
+  {
     "run_id": "dqw-2026-12-19-type_coercion",
     "generated_at": "2026-12-19T11:12:54Z",
     "date": "2026-12-19",
@@ -2324,19 +2337,6 @@
     "checks_run": 50,
     "anomalies_detected": 1,
     "schema_drift_count": 1,
-    "status": "ok"
-  },
-  {
-    "run_id": "dqw-2026-06-21-cardinality_collapse",
-    "generated_at": "2026-06-21T09:34:54Z",
-    "date": "2026-06-21",
-    "scenario": "cardinality_collapse",
-    "severity": "critical",
-    "gate_verdict": "fail",
-    "drift_detected": true,
-    "checks_run": 50,
-    "anomalies_detected": 1,
-    "schema_drift_count": 0,
     "status": "ok"
   }
 ]
