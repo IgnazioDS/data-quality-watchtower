@@ -1,5 +1,18 @@
 [
   {
+    "run_id": "dqw-2026-12-21-null_rate_shift",
+    "generated_at": "2026-12-21T13:47:08Z",
+    "date": "2026-12-21",
+    "scenario": "null_rate_shift",
+    "severity": "warning",
+    "gate_verdict": "fail",
+    "drift_detected": true,
+    "checks_run": 50,
+    "anomalies_detected": 1,
+    "schema_drift_count": 0,
+    "status": "ok"
+  },
+  {
     "run_id": "dqw-2026-12-20-schema_add",
     "generated_at": "2026-12-20T11:21:35Z",
     "date": "2026-12-20",
@@ -2322,19 +2335,6 @@
     "gate_verdict": "pass",
     "drift_detected": true,
     "checks_run": 51,
-    "anomalies_detected": 1,
-    "schema_drift_count": 1,
-    "status": "ok"
-  },
-  {
-    "run_id": "dqw-2026-06-22-type_coercion",
-    "generated_at": "2026-06-22T11:33:46Z",
-    "date": "2026-06-22",
-    "scenario": "type_coercion",
-    "severity": "critical",
-    "gate_verdict": "fail",
-    "drift_detected": true,
-    "checks_run": 50,
     "anomalies_detected": 1,
     "schema_drift_count": 1,
     "status": "ok"
