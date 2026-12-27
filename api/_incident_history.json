@@ -1,5 +1,18 @@
 [
   {
+    "run_id": "dqw-2026-12-27-value_distribution_shift",
+    "generated_at": "2026-12-27T12:19:21Z",
+    "date": "2026-12-27",
+    "scenario": "value_distribution_shift",
+    "severity": "warning",
+    "gate_verdict": "fail",
+    "drift_detected": true,
+    "checks_run": 50,
+    "anomalies_detected": 1,
+    "schema_drift_count": 0,
+    "status": "ok"
+  },
+  {
     "run_id": "dqw-2026-12-26-null_rate_shift",
     "generated_at": "2026-12-26T12:05:27Z",
     "date": "2026-12-26",
@@ -2324,19 +2337,6 @@
     "checks_run": 50,
     "anomalies_detected": 1,
     "schema_drift_count": 0,
-    "status": "ok"
-  },
-  {
-    "run_id": "dqw-2026-06-28-schema_add",
-    "generated_at": "2026-06-28T08:39:45Z",
-    "date": "2026-06-28",
-    "scenario": "schema_add",
-    "severity": "warning",
-    "gate_verdict": "pass",
-    "drift_detected": true,
-    "checks_run": 51,
-    "anomalies_detected": 1,
-    "schema_drift_count": 1,
     "status": "ok"
   }
 ]
